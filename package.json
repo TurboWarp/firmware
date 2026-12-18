@@ -1,0 +1,14 @@
+{
+  "name": "@turbowarp/firmware",
+  "version": "1.0.0",
+  "description": "Firmware files used by TurboWarp",
+  "author": "Thomas Weber",
+  "homepage": "https://github.com/TurboWarp/firmware#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TurboWarp/firmware.git"
+  },
+  "files": [
+    "microbit/"
+  ]
+}
